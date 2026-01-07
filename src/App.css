@@ -1,0 +1,59 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Cookie&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Poppins:wght@400;500&family=Space+Grotesk:wght@300..700&display=swap");
+* {
+  font-family: "Cookie", cursive;
+  /* font-family: "Poppins", sans-serif; */
+}
+::-webkit-scrollbar {
+  width: 0;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, var(--color1), #ffb7a5);
+}
+:root {
+  --color1: #ac83ef;
+  --color2: #4070f5;
+  --color3: #3b8f96;
+  --color4: #00aef2;
+  --color5: #ffffff;
+}
+html {
+  scroll-behavior: smooth;
+}
+nav .nav_link {
+  margin-left: 2rem !important;
+  font-size: 16px;
+  font-weight: 600;
+}
+.color {
+  color: var(--color1);
+}
+.logo {
+  text-shadow: 0 0 0.4em var(--color5);
+}
+.surname {
+  text-shadow: 0 0 1em var(--color5);
+}
+span button {
+  width: 40%;
+  border-radius: 5%;
+  padding: 8px 0px;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s;
+  background: linear-gradient(90deg, var(--color1), #ffb7a5);
+  box-shadow: 0 0 15px #bbcccb;
+}
+.wave-path {
+  stroke-dasharray: 100;
+  animation: waveAnimate 4s linear infinite;
+}
+@keyframes waveAnimate {
+  from {
+    stroke-dashoffset: 0;
+  }
+  to {
+    stroke-dashoffset: -100;
+  }
+}
